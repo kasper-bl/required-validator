@@ -1,0 +1,14 @@
+{
+    "name": "kasper-bl/requires-validator",
+    "description": "asdasdasdasd",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "kasper-bl",
+            "email": "momopoki75@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}

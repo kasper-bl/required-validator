@@ -1,0 +1,13 @@
+<?php
+
+namespace RequiredValidator;
+
+class RequiredValidator extends AbstractValidator
+{
+    protected string $message = 'Поле :field обязательно для заполнения';
+
+    public function rule(): bool
+    {
+        return !empty($this->value);
+    }
+}
